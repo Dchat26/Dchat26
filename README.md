@@ -52,5 +52,4 @@
 
 | 저장소 | 플랫폼 |
 | --- | --- |
-| [Algorithm](https://github.com/Dchat26/Algorithm) | 백준 · 프로그래머스 · 구름LEVEL |
-| [Codetree](https://github.com/Dchat26/Codetree) | 코드트리 |
+| [Algorithm](https://github.com/Dchat26/Algorithm) | 백준 · 프로그래머스 · 구름LEVEL · 코드트리 |

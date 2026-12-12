@@ -50,9 +50,7 @@
 
 꾸준히 문제를 풀며 기록하고 있습니다.
 
-| 플랫폼 | 저장소 |
+| 저장소 | 플랫폼 |
 | --- | --- |
-| 백준 | [Baekjoon](https://github.com/Dchat26/Baekjoon) |
-| 코드트리 | [Codetree](https://github.com/Dchat26/Codetree) |
-| 구름 | [Goorm](https://github.com/Dchat26/Goorm) |
-| 프로그래머스 | [Programmers](https://github.com/Dchat26/Programmers) |
+| [Algorithm](https://github.com/Dchat26/Algorithm) | 백준 · 프로그래머스 · 구름LEVEL |
+| [Codetree](https://github.com/Dchat26/Codetree) | 코드트리 |

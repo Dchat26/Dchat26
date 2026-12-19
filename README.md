@@ -53,3 +53,11 @@
 | 저장소 | 플랫폼 |
 | --- | --- |
 | [Algorithm](https://github.com/Dchat26/Algorithm) | 백준 · 프로그래머스 · 구름LEVEL · 코드트리 |
+
+<br>
+
+## 📜 자격증
+
+| 자격증 | 취득 | 비고 |
+| --- | --- | --- |
+| 정보처리기사 | 2026.12 | 📝 [합격 후기](https://dchat26.tistory.com/78) |
